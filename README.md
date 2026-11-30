@@ -1,4 +1,4 @@
-# Práctica 3: GPS — Matemática Discreta
+# Práctica de GPS — IMAT
 
 Repositorio de la práctica 3 (GPS) para la asignatura de Matemática Discreta en el Grado en Ingeniería Matemática e Inteligencia Artificial (IMAT), ICAI — Universidad Pontificia Comillas.
 
